@@ -8,11 +8,6 @@ const links = [
   { href: '#contato', label: 'Contato' },
 ]
 
-const initials = profile.shortName
-  .split(' ')
-  .map((w) => w[0])
-  .join('')
-
 function toggleTheme() {
   const root = document.documentElement
   const current =
@@ -29,7 +24,11 @@ function toggleTheme() {
   <div class="nav-shell">
     <nav class="nav" aria-label="Principal">
       <a class="brand" href="#topo" :aria-label="`${profile.shortName}, voltar ao topo`">
-        <span class="mark">{{ initials }}</span>
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#13242e" />
+          <text x="32" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="30" fill="#fbfbf2">ME</text>
+          <circle cx="51" cy="44" r="4" fill="#d62828" />
+        </svg>
         <span class="name">{{ profile.shortName }}</span>
       </a>
       <div class="links">
@@ -74,15 +73,12 @@ function toggleTheme() {
   letter-spacing: -0.02em;
 }
 .mark {
-  display: grid;
-  place-items: center;
+  flex: none;
+  display: block;
   width: 36px;
   height: 36px;
-  border-radius: 50%;
-  background: var(--grad);
-  color: #fff;
-  font-size: 13px;
-  letter-spacing: 0;
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px var(--line);
 }
 .links {
   display: flex;
