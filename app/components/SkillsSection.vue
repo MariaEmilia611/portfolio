@@ -12,7 +12,7 @@ const colorOf = (item: string) => {
 <template>
   <section id="habilidades" class="band">
     <div class="wrap">
-      <span class="eyebrow">03 · Habilidades</span>
+      <span class="eyebrow">Habilidades</span>
       <h2>Ferramentas do dia a dia</h2>
       <p class="lead">O que uso para tirar as telas do papel e colocar em produção.</p>
 

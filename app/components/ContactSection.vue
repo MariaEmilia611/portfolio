@@ -17,7 +17,7 @@ const brand: Record<Contact['icon'], string> = {
     <div class="wrap">
       <div class="panel reveal">
         <div class="glow" aria-hidden="true" />
-        <span class="eyebrow">04 · Contato</span>
+        <span class="eyebrow">Contato</span>
         <h2>Vamos <span class="grad-text">conversar?</span></h2>
         <p class="lead">Aberta a oportunidades como desenvolvedora front-end.</p>
 

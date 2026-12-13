@@ -6,7 +6,7 @@ import { steps } from '~/data/portfolio'
   <section id="trajetoria" class="band">
     <div class="wrap layout">
       <div class="head">
-        <span class="eyebrow">02 · Trajetória</span>
+        <span class="eyebrow">Trajetória</span>
         <h2>Do administrativo ao código</h2>
         <p class="lead">Sempre perto de quem usa o sistema.</p>
       </div>

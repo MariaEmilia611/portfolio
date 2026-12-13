@@ -4,7 +4,7 @@ import ShotLogin from './shots/ShotLogin.vue'
 import ShotAlert from './shots/ShotAlert.vue'
 import ShotPassword from './shots/ShotPassword.vue'
 
-const props = defineProps<{ project: Project; index: number; featured?: boolean }>()
+const props = defineProps<{ project: Project; featured?: boolean }>()
 
 const shots = {
   login: ShotLogin,
@@ -13,7 +13,6 @@ const shots = {
 } as const
 
 const shot = computed(() => shots[props.project.shot])
-const number = computed(() => String(props.index).padStart(2, '0'))
 </script>
 
 <template>
@@ -24,7 +23,6 @@ const number = computed(() => String(props.index).padStart(2, '0'))
       </div>
     </div>
     <div class="body">
-      <span class="num">{{ number }}</span>
       <h3>{{ project.title }}</h3>
       <p>{{ project.description }}</p>
       <div class="tags">
@@ -95,10 +93,6 @@ const number = computed(() => String(props.index).padStart(2, '0'))
   flex-direction: column;
   gap: 12px;
   flex: 1;
-}
-.num {
-  font: 500 13px var(--mono);
-  color: var(--accent);
 }
 h3 {
   font-size: clamp(22px, 2.2vw, 28px);
