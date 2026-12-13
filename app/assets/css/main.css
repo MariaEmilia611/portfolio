@@ -102,20 +102,12 @@ img {
 }
 
 .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+  display: inline-block;
   font: 500 13px/1 var(--mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 18px;
-}
-.eyebrow::before {
-  content: '';
-  width: 28px;
-  height: 1.5px;
-  background: currentColor;
 }
 
 .lead {
